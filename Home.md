@@ -27,3 +27,16 @@ Trigger a reaction for the vulnerability to manifest itself (for example a netwo
 
 ### What are the technologies used?
 The laboratory make use of Python, Vagrant, Ansible and VirtualBox.
+
+## Content
+### Installation
+See installation.
+
+### Launching the laboratory
+See launch.
+
+### Understanding and running the vulnerabilities
+See vulnerabilities.
+
+### Inventory
+See inventory.
