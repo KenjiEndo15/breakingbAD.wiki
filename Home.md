@@ -30,13 +30,13 @@ The laboratory make use of Python, Vagrant, Ansible and VirtualBox.
 
 ## Content
 ### Installation
-See installation.
+See [installation](https://github.com/KenjiEndo15/breakingbAD/wiki/Installation).
 
 ### Launching the laboratory
-See launch.
+See [launch](https://github.com/KenjiEndo15/breakingbAD/wiki/Launch).
 
 ### Understanding and running the vulnerabilities
-See vulnerabilities.
+See [vulnerabilities](https://github.com/KenjiEndo15/breakingbAD/wiki/Vulnerabilities).
 
 ### Inventory
-See inventory.
+See [inventory](https://github.com/KenjiEndo15/breakingbAD/wiki/Inventory).
